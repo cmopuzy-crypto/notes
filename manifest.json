@@ -1,0 +1,11 @@
+{
+    "display_name": "Заметки · Mono Notes",
+    "author": "OpenAI",
+    "version": "1.0.0",
+    "loading_order": 80,
+    "js": "index.js",
+    "requires": [],
+    "optional": [],
+    "dependencies": [],
+    "auto_update": false
+}
